@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 import type { UserProfile } from './types';
 
 // A generic hook to manage a value in localStorage
-function useLocalStorage<T>(key: string, initialValue: T): [T, (value: T | ((val: T) => T)) => void] {
+export function useLocalStorage<T>(key: string, initialValue: T): [T, (value: T | ((val: T) => T)) => void] {
   const [storedValue, setStoredValue] = useState<T>(() => {
     if (typeof window === 'undefined') {
       return initialValue;
