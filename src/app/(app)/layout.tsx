@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { useUserProfile } from '@/lib/hooks';
 import {
@@ -18,14 +18,19 @@ import { Separator } from '@/components/ui/separator';
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const { profile, isLoading } = useUserProfile();
   const router = useRouter();
+  const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
-    if (!isLoading && !profile) {
+    setIsClient(true);
+  }, []);
+
+  useEffect(() => {
+    if (isClient && !isLoading && !profile) {
       router.replace('/onboarding');
     }
-  }, [profile, isLoading, router]);
+  }, [profile, isLoading, router, isClient]);
 
-  if (isLoading || !profile) {
+  if (!isClient || isLoading || !profile) {
     return (
       <div className="flex h-screen items-center justify-center">
         <p>Loading...</p>
