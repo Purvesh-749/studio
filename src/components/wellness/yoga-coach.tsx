@@ -27,7 +27,7 @@ export function YogaCoach() {
   
   const videoRef = useRef<HTMLVideoElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const poseLandmarkerRef = useRef<any>(null); // Using 'any' for simplicity with CDN script
+  const poseLandmarkerRef = useRef<PoseLandmarker | null>(null);
   const drawingUtilsRef = useRef<DrawingUtils | null>(null);
   const animationFrameId = useRef<number>();
 
@@ -36,7 +36,7 @@ export function YogaCoach() {
 
   const loadMediaPipe = useCallback(async () => {
     try {
-      const { PoseLandmarker, FilesetResolver, DrawingUtils } = await import('@mediapipe/tasks-vision');
+      const { PoseLandmarker, FilesetResolver } = await import('@mediapipe/tasks-vision');
       const vision = await FilesetResolver.forVisionTasks(
         'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'
       );
@@ -84,7 +84,7 @@ export function YogaCoach() {
     const landmarker = poseLandmarkerRef.current;
     const drawingUtils = drawingUtilsRef.current;
     if (landmarker && drawingUtils) {
-      const results: PoseLandmarkerResult = landmarker.detectForVideo(video, Date.now());
+      const results: PoseLandmarkerResult = landmarker.detectForVideo(video, performance.now());
       const ctx = canvas.getContext('2d');
       if (ctx) {
         ctx.save();
@@ -267,5 +267,4 @@ export function YogaCoach() {
       </div>
     </div>
   );
-
-    
+}
