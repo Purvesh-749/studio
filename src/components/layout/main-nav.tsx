@@ -42,16 +42,16 @@ export function MainNav() {
     <SidebarMenu>
       {links.map((link) => (
         <SidebarMenuItem key={link.href}>
-          <Link href={link.href} passHref legacyBehavior>
-            <SidebarMenuButton
-              as="a"
-              isActive={pathname.startsWith(link.href)}
-              tooltip={link.label}
-            >
+          <SidebarMenuButton
+            asChild
+            isActive={pathname.startsWith(link.href)}
+            tooltip={link.label}
+          >
+            <Link href={link.href}>
               <link.icon className="h-5 w-5" />
               <span>{link.label}</span>
-            </SidebarMenuButton>
-          </Link>
+            </Link>
+          </SidebarMenuButton>
         </SidebarMenuItem>
       ))}
     </SidebarMenu>
