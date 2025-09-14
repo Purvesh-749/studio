@@ -1,7 +1,8 @@
+
 'use client';
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import type { DrawingUtils, PoseLandmarkerResult } from '@mediapipe/tasks-vision';
+import { PoseLandmarker, DrawingUtils, PoseLandmarkerResult } from '@mediapipe/tasks-vision';
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -266,4 +267,5 @@ export function YogaCoach() {
       </div>
     </div>
   );
-}
+
+    
