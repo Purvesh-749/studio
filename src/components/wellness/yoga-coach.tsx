@@ -48,7 +48,11 @@ export function YogaCoach() {
         numPoses: 1,
       });
       poseLandmarkerRef.current = landmark;
-      drawingUtilsRef.current = new DrawingUtils();
+      const canvas = canvasRef.current;
+      const ctx = canvas?.getContext('2d');
+      if (ctx) {
+        drawingUtilsRef.current = new DrawingUtils(ctx);
+      }
       setIsMediaPipeLoading(false);
     } catch (error) {
       console.error('Failed to load MediaPipe:', error);
