@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tadasana",
+    "name": "Tadasana (Mountain Pose)",
+    "steps": [
+      "Stand tall with your big toes touching and heels slightly apart.",
+      "Ground down through all four corners of your feet.",
+      "Engage your thigh muscles to lift your kneecaps.",
+      "Tuck your tailbone slightly and engage your core.",
+      "Roll your shoulders back and down, letting your arms hang by your sides with palms facing forward.",
+      "Lengthen your neck and keep your gaze soft and straight ahead."
+    ],
+    "benefits": ["Improves posture", "Strengthens thighs, knees, and ankles", "Firms abdomen and buttocks", "Relieves sciatica"],
+    "contraindications": ["Frequent headaches", "Insomnia", "Low blood pressure"],
+    "difficulty": "Beginner",
+    "media": ""
+  },
+  {
+    "id": "utkatasana",
+    "name": "Utkatasana (Chair Pose)",
+    "steps": [
+      "Start in Tadasana (Mountain Pose).",
+      "Inhale and raise your arms overhead, perpendicular to the floor.",
+      "Exhale and bend your knees, as if you're sitting in a chair.",
+      "Keep your thighs as parallel to the floor as possible.",
+      "Shift your weight into your heels and keep your torso long.",
+      "Hold the pose, keeping your gaze forward."
+    ],
+    "benefits": ["Strengthens the ankles, calves, thighs, and spine", "Stretches shoulders and chest", "Stimulates abdominal organs"],
+    "contraindications": ["Frequent headaches", "Insomnia", "Low blood pressure"],
+    "difficulty": "Beginner",
+    "media": ""
+  },
+  {
+    "id": "warrior-ii",
+    "name": "Virabhadrasana II (Warrior II Pose)",
+    "steps": [
+      "Start in Tadasana. Step your feet 3.5 to 4 feet apart.",
+      "Raise your arms parallel to the floor and reach them actively out to your sides.",
+      "Turn your right foot out 90 degrees and your left foot in slightly.",
+      "Bend your right knee over the right ankle, so the shin is perpendicular to the floor.",
+      "Keep your left leg straight. Turn your head to the right and look out over your fingers.",
+      "Repeat on the other side."
+    ],
+    "benefits": ["Strengthens and stretches the legs, ankles, groins, chest, and shoulders", "Increases stamina", "Relieves backaches"],
+    "contraindications": ["High blood pressure", "Neck problems (don't turn head, look straight ahead)"],
+    "difficulty": "Beginner",
+    "media": ""
+  },
+  {
+    "id": "balasana",
+    "name": "Balasana (Child's Pose)",
+    "steps": [
+      "Kneel on the floor. Touch your big toes together and sit on your heels.",
+      "Separate your knees about as wide as your hips.",
+      "Exhale and lay your torso down between your thighs.",
+      "Lay your hands on the floor alongside your torso, palms up, or stretch them out in front of you.",
+      "Rest your forehead on the floor.",
+      "Breathe deeply and relax."
+    ],
+    "benefits": ["Gently stretches the hips, thighs, and ankles", "Calms the brain and helps relieve stress and fatigue", "Relieves back and neck pain"],
+    "contraindications": ["Diarrhea", "Knee injury", "Pregnancy"],
+    "difficulty": "Beginner",
+    "media": ""
+  },
+  {
+    "id": "adho-mukha-svanasana",
+    "name": "Adho Mukha Svanasana (Downward-Facing Dog)",
+    "steps": [
+      "Start on your hands and knees (tabletop position).",
+      "Tuck your toes and lift your hips up and back, forming an inverted 'V' shape.",
+      "Press firmly into your hands, keeping your fingers spread wide.",
+      "Keep your head between your upper arms; don't let it hang.",
+      "Try to straighten your legs and lower your heels toward the ground.",
+      "Engage your core and keep your spine long."
+    ],
+    "benefits": ["Energizes the body", "Stretches the shoulders, hamstrings, calves, and hands", "Strengthens the arms and legs", "Helps relieve mild depression and stress"],
+    "contraindications": ["Carpal tunnel syndrome", "High blood pressure", "Late-term pregnancy"],
+    "difficulty": "Beginner",
+    "media": ""
+  }
+]

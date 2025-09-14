@@ -1,0 +1,46 @@
+[
+  {
+    "country": "USA",
+    "emergencyNumber": "911",
+    "helplines": [
+      { "name": "National Domestic Violence Hotline", "phone": "1-800-799-7233" },
+      { "name": "National Sexual Assault Hotline", "phone": "1-800-656-4673" },
+      { "name": "Suicide & Crisis Lifeline", "phone": "988" }
+    ]
+  },
+  {
+    "country": "India",
+    "emergencyNumber": "112",
+    "helplines": [
+      { "name": "Women in Distress", "phone": "1091" },
+      { "name": "National Commission for Women", "phone": "7827170170" },
+      { "name": "Domestic Abuse", "phone": "181" }
+    ]
+  },
+  {
+    "country": "UK",
+    "emergencyNumber": "999",
+    "helplines": [
+      { "name": "National Domestic Abuse Helpline", "phone": "0808 2000 247" },
+      { "name": "Rape Crisis", "phone": "0808 802 9999" },
+      { "name": "Samaritans", "phone": "116 123" }
+    ]
+  },
+  {
+    "country": "Canada",
+    "emergencyNumber": "911",
+    "helplines": [
+      { "name": "Assaulted Women's Helpline", "phone": "1-866-863-0511" },
+      { "name": "Kids Help Phone", "phone": "1-800-668-6868" },
+      { "name": "Talk Suicide Canada", "phone": "1-833-456-4566" }
+    ]
+  },
+  {
+    "country": "Australia",
+    "emergencyNumber": "000",
+    "helplines": [
+      { "name": "1800RESPECT", "phone": "1800 737 732" },
+      { "name": "Lifeline Australia", "phone": "13 11 14" }
+    ]
+  }
+]

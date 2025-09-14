@@ -1,0 +1,110 @@
+[
+  {
+    "id": "menstruation",
+    "name": "Menstruation",
+    "brief": "Menstruation is the monthly shedding of the uterine lining. While a natural process, it can come with symptoms like cramps, mood swings, and fatigue.",
+    "causes": ["Hormonal fluctuations (estrogen and progesterone)", "Uterine contractions"],
+    "precautions": ["Maintain a balanced diet rich in iron and magnesium.", "Stay hydrated by drinking plenty of water.", "Avoid excessive salt and caffeine which can worsen bloating."],
+    "lifestyleTips": ["Regular, gentle exercise like walking or yoga can alleviate cramps.", "Prioritize stress management techniques such as meditation or deep breathing.", "Ensure adequate sleep to help manage mood and energy levels."],
+    "homeRemedies": ["Apply a heating pad or take a warm bath for cramps.", "Drink ginger or chamomile tea to soothe nausea and discomfort.", "Eat small, frequent meals to maintain stable blood sugar levels."],
+    "redFlags": ["Soaking through one or more pads or tampons every hour for several consecutive hours.", "Severe pain not relieved by over-the-counter medication.", "Periods lasting longer than 7 days.", "Passing blood clots larger than a quarter."],
+    "assessmentQuestions": [
+      { "id": "q1", "text": "Are your menstrual cramps severe enough to interfere with daily activities?" },
+      { "id": "q2", "text": "Do you experience very heavy bleeding?" },
+      { "id": "q3", "text": "Are your cycles highly irregular (e.g., shorter than 21 days or longer than 35 days)?" },
+      { "id": "q4", "text": "Do you experience significant mood swings, anxiety, or depression around your period?" },
+      { "id": "q5", "text": "Do you often feel fatigued or exhausted during your period?" },
+      { "id": "q6", "text": "Have you noticed any bleeding or spotting between periods?" }
+    ]
+  },
+  {
+    "id": "menopause",
+    "name": "Menopause",
+    "brief": "Menopause is a natural biological process marking the end of menstrual cycles. It's diagnosed after 12 months without a menstrual period.",
+    "causes": ["Natural decline of reproductive hormones, primarily estrogen.", "Surgical removal of ovaries (hysterectomy)."],
+    "precautions": ["Focus on a diet rich in calcium and Vitamin D for bone health.", "Limit caffeine and alcohol, which can trigger hot flashes.", "Incorporate weight-bearing exercises to maintain bone density."],
+    "lifestyleTips": ["Dress in layers to manage hot flashes.", "Practice stress-reduction techniques.", "Use water-based lubricants for vaginal dryness."],
+    "homeRemedies": ["Consume soy, flaxseed, and other sources of plant estrogens.", "Stay cool, especially at night, to reduce night sweats.", "Black cohosh or evening primrose oil (consult a doctor first)."],
+    "redFlags": ["Any vaginal bleeding after menopause.", "Osteoporosis or bone fractures.", "Severe depression or anxiety."],
+    "assessmentQuestions": [
+        { "id": "q1", "text": "Are you experiencing frequent hot flashes or night sweats?" },
+        { "id": "q2", "text": "Have you noticed changes in your sleep patterns, such as insomnia?" },
+        { "id": "q3", "text": "Are you experiencing vaginal dryness or discomfort?" },
+        { "id": "q4", "text": "Do you have mood swings, irritability, or increased anxiety?" },
+        { "id": "q5", "text": "Have you noticed thinning hair or dry skin?" },
+        { "id": "q6", "text": "Are you having difficulty with memory or concentration ('brain fog')?" }
+    ]
+  },
+  {
+    "id": "pre-pregnancy",
+    "name": "Pre-pregnancy",
+    "brief": "Pre-pregnancy health, or preconception care, focuses on steps to take before pregnancy to increase the chances of a healthy baby.",
+    "causes": ["N/A - This is a preparatory phase."],
+    "precautions": ["Take a daily prenatal vitamin with folic acid.", "Avoid smoking, alcohol, and illicit drugs.", "Maintain a healthy weight through diet and exercise."],
+    "lifestyleTips": ["Track your menstrual cycle to understand your fertile window.", "Reduce stress levels.", "Ensure all vaccinations are up to date."],
+    "homeRemedies": ["N/A"],
+    "redFlags": ["Underlying chronic conditions (diabetes, high blood pressure) that are not well-managed.", "History of genetic disorders.", "Inability to conceive after a year of trying (or 6 months if over 35)."],
+     "assessmentQuestions": [
+      { "id": "q1", "text": "Are you taking a prenatal vitamin containing at least 400mcg of folic acid?" },
+      { "id": "q2", "text": "Is your weight within a healthy range for your height (BMI 18.5-24.9)?" },
+      { "id": "q3", "text": "Do you engage in regular, moderate exercise?" },
+      { "id": "q4", "text": "Have you stopped smoking, drinking alcohol, and using recreational drugs?" },
+      { "id": "q5", "text": "Are your chronic health conditions (if any) well-managed?" },
+      { "id": "q6", "text": "Have you discussed your pregnancy plans and any medications you're taking with your doctor?" }
+    ]
+  },
+  {
+    "id": "post-pregnancy",
+    "name": "Post-pregnancy",
+    "brief": "The postpartum period is the time after childbirth. It's a period of significant physical and emotional change and requires careful self-care.",
+    "causes": ["Hormonal shifts", "Physical recovery from childbirth", "Sleep deprivation", "Stress of a new baby"],
+    "precautions": ["Allow your body time to heal; avoid strenuous activity until cleared by a doctor.", "Pay attention to your mental health and watch for signs of postpartum depression.", "Stay hydrated, especially if breastfeeding."],
+    "lifestyleTips": ["Sleep when the baby sleeps to combat fatigue.", "Accept help from friends and family.", "Join a new mothers' support group."],
+    "homeRemedies": ["Sitz baths for perineal healing.", "Healthy, easy-to-prepare meals and snacks.", "Gentle walks to boost mood and aid recovery."],
+    "redFlags": ["Fever over 100.4°F (38°C).", "Heavy vaginal bleeding that soaks a pad in an hour.", "Thoughts of harming yourself or your baby.", "Painful, red, or swollen area on your leg.", "Severe headache or vision changes."],
+     "assessmentQuestions": [
+      { "id": "q1", "text": "Are you feeling persistently sad, anxious, or 'empty' for more than two weeks?" },
+      { "id": "q2", "text": "Are you experiencing heavy bleeding, fever, or foul-smelling discharge?" },
+      { "id": "q3", "text": "Do you feel overwhelmed and have difficulty bonding with your baby?" },
+      { "id": "q4", "text": "Are you getting enough rest and support from others?" },
+      { "id": "q5", "text": "Is pain (e.g., from C-section or perineal tear) well-managed?" },
+      { "id": "q6", "text": "Are you experiencing any issues with breastfeeding, such as pain or clogged ducts?" }
+    ]
+  },
+  {
+    "id": "pcos-pcod",
+    "name": "PCOS/PCOD",
+    "brief": "Polycystic Ovary Syndrome (PCOS) is a hormonal disorder common among women of reproductive age, often causing irregular periods and excess androgen levels.",
+    "causes": ["Exact cause unknown; linked to genetics, insulin resistance, and inflammation."],
+    "precautions": ["Manage weight, as even a small weight loss can improve symptoms.", "Follow a low-glycemic diet to help manage insulin levels.", "Regular exercise is crucial for weight and insulin management."],
+    "lifestyleTips": ["Focus on a balanced diet with whole grains, lean proteins, and plenty of vegetables.", "Incorporate both cardio and strength training.", "Monitor blood sugar and cholesterol levels regularly."],
+    "homeRemedies": ["Spearmint tea may help reduce androgen levels.", "Cinnamon may help improve insulin sensitivity.", "Prioritize stress management as stress can worsen hormonal imbalances."],
+    "redFlags": ["Symptoms of diabetes (increased thirst/urination, fatigue).", "Absence of periods for several months.", "Severe acne or hirsutism (excess hair growth)."],
+     "assessmentQuestions": [
+      { "id": "q1", "text": "Are your periods irregular, infrequent, or absent?" },
+      { "id": "q2", "text": "Have you noticed excess hair growth on your face, chest, or back?" },
+      { "id": "q3", "text": "Are you struggling with persistent acne?" },
+      { "id": "q4", "text": "Have you experienced significant, unexplained weight gain or difficulty losing weight?" },
+      { "id": "q5", "text": "Do you have patches of dark, velvety skin (acanthosis nigricans)?" },
+      { "id": "q6", "text": "Have you been trying to conceive without success for over a year?" }
+    ]
+  },
+  {
+    "id": "thyroid-anemia",
+    "name": "Thyroid & Anemia",
+    "brief": "Thyroid disorders (like hypothyroidism or hyperthyroidism) and anemia (iron deficiency) can cause fatigue, mood changes, and weight fluctuations.",
+    "causes": ["Autoimmune disease (Hashimoto's, Graves')", "Iodine deficiency", "Iron deficiency in diet", "Blood loss"],
+    "precautions": ["Get regular blood tests to monitor thyroid hormone and iron levels.", "If you have hypothyroidism, ensure you take medication as prescribed.", "Eat an iron-rich diet (lean meats, beans, spinach)."],
+    "lifestyleTips": ["Pair iron-rich foods with Vitamin C to enhance absorption.", "Manage stress, which can affect thyroid function.", "Get consistent, moderate exercise to combat fatigue."],
+    "homeRemedies": ["Ensure adequate intake of selenium and zinc for thyroid health (brazil nuts, seeds).", "Cook in cast-iron skillets to add small amounts of iron to food.", "Avoid calcium supplements around the time you eat iron-rich meals, as it can inhibit absorption."],
+    "redFlags": ["Rapid, unexplained weight change.", "Heart palpitations or a very slow heart rate.", "Extreme fatigue or shortness of breath on exertion.", "Noticeable swelling in the neck (goiter)."],
+     "assessmentQuestions": [
+      { "id": "q1", "text": "Do you often feel unusually tired or fatigued, despite getting enough sleep?" },
+      { "id": "q2", "text": "Have you experienced unexplained weight gain or loss?" },
+      { "id": "q3", "text": "Do you feel unusually cold or sensitive to cold temperatures?" },
+      { "id": "q4", "text": "Have you noticed changes in your hair (thinning, brittleness) or skin (dryness)?" },
+      { "id": "q5", "text": "Are you experiencing shortness of breath or dizziness?" },
+      { "id": "q6", "text": "Do you have constipation (for hypothyroid) or frequent bowel movements (for hyperthyroid)?" }
+    ]
+  }
+]

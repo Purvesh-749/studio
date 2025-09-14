@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "menstruation",
+      "description": "A calming image representing menstruation wellness, perhaps with floral or water elements.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "wellness abstract"
+    },
+    {
+      "id": "menopause",
+      "description": "An image representing the transition of menopause with grace and strength.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "serene nature"
+    },
+    {
+      "id": "pre-pregnancy",
+      "description": "An image symbolizing preparation and health for pre-pregnancy.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "healthy lifestyle"
+    },
+    {
+      "id": "post-pregnancy",
+      "description": "A gentle image depicting post-pregnancy recovery and motherhood.",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "mother baby"
+    },
+    {
+      "id": "pcos-pcod",
+      "description": "An empowering image for managing PCOS/PCOD with a focus on balance.",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "balance stones"
+    },
+    {
+      "id": "thyroid-anemia",
+      "description": "An image related to vitality and energy for thyroid and anemia conditions.",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "energy light"
+    }
+  ]
 }

@@ -1,0 +1,7 @@
+{
+  "cramps": ["Apply a heating pad or hot water bottle to your abdomen.", "Drink warm chamomile or ginger tea.", "Engage in light exercise like walking or gentle stretching.", "Take a warm bath with Epsom salts."],
+  "nausea": ["Sip on ginger or peppermint tea.", "Eat small, bland foods like crackers or toast (BRAT diet).", "Avoid strong smells and greasy or spicy foods.", "Get fresh air."],
+  "bloating": ["Drink peppermint or fennel tea.", "Avoid carbonated beverages and chewing gum.", "Take a gentle walk to help digestion.", "Limit high-salt foods."],
+  "stress": ["Practice deep breathing exercises for 5-10 minutes.", "Try a guided meditation app or video.", "Take a warm bath with lavender oil.", "Engage in a hobby you enjoy."],
+  "headache": ["Drink plenty of water to ensure you're hydrated.", "Apply a cold compress to your forehead or the back of your neck.", "Rest in a quiet, dark room.", "Gently massage your neck and shoulders."]
+}
